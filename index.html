@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS PRACTISE</title>
+    <link rel="stylesheet" href="stilus.css">
+</head>
+<body>
+    
+        <!-- table>(tr>th{napok}*5)+(tr>td{órák}*5)*8 -->
+
+        <!-- table>(tr>th{napok}*5)+(tr>(td[style="background-color:green"]+td{órák}*3+td[style="background-color:red"]))*8 -->
+
+        <!-- table>(tr>th[style="font-weight:bold"]{napok}*5)+(tr>td{órák}*8)*5 -->
+
+        <!-- table>(tr>th[style="font-weight:bold"]{napok}*5)+(tr>td{órák}*8)*5 -->
+
+        <table>
+            <caption>ÓRAREND</caption>
+            <thead> 
+                <tr>
+                    <th></th>
+                    <th style="font-weight:bold">Hétfő</th>
+                    <th style="font-weight:bold">Kedd</th>
+                    <th style="font-weight:bold">Szerda</th>
+                    <th style="font-weight:bold">Csütörtök</th>
+                    <th style="font-weight:bold">Péntek</th>
+                </tr>
+            </thead>
+           <tbody>
+                <tr>
+                    <td>1.</td>
+                    <td></td>
+                    <td class="szin_ang">Angol</td>
+                    <td rowspan="3"></td>
+                    <td></td>
+                    <td rowspan="4" class="szin_AAF">Asztali alkalmazások fejlesztése</td>
+                </tr>
+                <tr>
+                    <td>2.</td>
+                    <td class="szin_ofo">Osztályfőnöki</td>
+                    <div class="terem_35"><p>35</p></div>
+                    <td class="szin_tesi">Testnevelés</td>
+                    <td class="szin_tori">Történelem</td>
+                </tr>
+                <tr>
+                    <td>3.</td>
+                    <td class="szin_tesi">Testnevelés</td>
+                    <td class="szin_tori">Történelem</td>
+                    <td class="szin_mat">Matematika</td>
+                </tr>
+                <tr>
+                    <td>4.</td>
+                    <td class="szin_mat">Matematika</td>
+                    <td class="szin_mat">Matematika</td>
+                    <td rowspan="2" class="szin_ABK">Adatbázis-kezelés</td>
+                    <td class="szin_ang">Angol</td>
+                </tr>
+                <tr>
+                    <td>5.</td>
+                    <td class="szin_fiz">Fizika</td>
+                    <td rowspan="2" class="szin_ird">Irodalom</td>
+                    <td class="szin_ang">Angol</td>
+                    <td class="szin_szakAng">Szakmai angol</td>
+                </tr>
+
+                <tr>
+                    <td>6.</td>
+                    <td class="szin_ird">Irodalom</td>
+                    <td rowspan="3" class="szin_WP">Webprogramozás</td>
+                    <td class="szin_mat">Matematika</td>
+                    <td rowspan="3" class="szin_IPM">IKT projektmunka</td>
+                </tr>
+
+                <tr>
+                    <td>7.</td>
+                    <td class="szin_nyelv">Magyar nyelv</td>
+                    <td class="szin_ang">Angol</td>
+                    <td class="szin_fiz">Fizika</td>
+                </tr>
+
+                <tr>
+                    <td>8.</td>
+                    <td class="szin_szakAng">Szakmai angol</td>
+                    <td></td>
+                    <td class="szin_tesi">Testnevelés</td>
+                </tr>
+            </tbody>
+            <tfoot>
+
+            </tfoot>
+        </table>
+
+
+        <!-- table>(tr>th{napok}*5)+(tr>(td[style="background-color:green"]+td{órák}*3+td[style="background-color:red"]))*8 -->
+</body>
+</html>

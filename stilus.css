@@ -1,0 +1,74 @@
+body{
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+table, tr, th, td{
+    border: 1px solid black;
+    border-width: 3px;
+    
+
+}
+
+th, td{
+    text-align: center;
+    padding: 5px;
+}
+
+.szin_ofo{
+    background-color: rgb(144, 179, 144);
+}
+
+.szin_tesi{
+    background-color: rgb(195, 212, 205);
+}
+
+.szin_ang{
+    background-color: rgb(60, 151, 194);
+}
+
+.szin_AAF{
+    background-color: rgb(0, 77, 243);
+}
+
+.szin_tori{
+    background-color: rgb(255, 115, 0);
+}
+
+.szin_mat{
+    background-color: rgb(243, 201, 13);
+}
+
+.szin_fiz{
+    background-color: rgb(99, 223, 16);
+}
+
+.szin_szakAng{
+    background-color: rgb(68, 87, 138);
+}
+
+.szin_nyelv{
+    background-color: rgb(213, 10, 240);
+}
+
+.szin_ird{
+    background-color: rgb(248, 5, 5);
+}
+
+.szin_ABK{
+    background-color: rgb(143, 141, 134);
+}
+
+.szin_WP{
+    background-color: rgb(221, 82, 82);
+}
+
+.szin_IPM{
+    background-color: rgb(204, 193, 99);
+}
+
+.terem_35{
+    color: rgb(143, 152, 170);
+    width: 5px;
+}
